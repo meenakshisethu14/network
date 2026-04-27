@@ -1,0 +1,11 @@
+#!/bin/bash
+pid=$$
+for file in *
+do
+	if [ -f"$file" ];then
+		mv "$file" "$file.$pid"
+	echo "renamed $file to $file.$pid"
+	fi
+done
+for f in *.5478; do mv "$f" "${f%.5478}"; done
+

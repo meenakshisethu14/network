@@ -1,0 +1,6 @@
+#!/bin/bash
+read -p "enter the breadth:" b
+read -p "enter the height:" h
+area=$((($b * $h) / 2))
+echo "area of the triangle : $area"
+

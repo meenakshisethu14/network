@@ -1,0 +1,17 @@
+#!/bin/bash
+read -p "enter the file name" n
+if [ -f "$n" ];then
+line_c=0
+word_c=0
+while read -r l ;do
+line_c=$(( line_c + 1 ))
+for i in $l;do
+word_c=$(( word_c + 1 ))
+done
+done < "$n"
+echo "number of line $line_c"
+echo "number of word $word_c"
+else
+echo "file not found"
+fi
+
